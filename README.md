@@ -33,6 +33,7 @@ This is for storing my leetcode submissions
 | [1882-process-tasks-using-servers](https://github.com/AlenSony/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2008-maximum-earnings-from-taxi](https://github.com/AlenSony/LeetCode/tree/main/2008-maximum-earnings-from-taxi/) | Medium |
 | [2029-stone-game-ix](https://github.com/AlenSony/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
+| [2256-minimum-average-difference](https://github.com/AlenSony/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2942-find-words-containing-character](https://github.com/AlenSony/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/AlenSony/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Math
@@ -270,4 +271,8 @@ This is for storing my leetcode submissions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/AlenSony/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/AlenSony/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
