@@ -36,6 +36,7 @@ This is for storing my leetcode submissions
 | [2256-minimum-average-difference](https://github.com/AlenSony/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2942-find-words-containing-character](https://github.com/AlenSony/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/AlenSony/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AlenSony/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@ This is for storing my leetcode submissions
 | [2029-stone-game-ix](https://github.com/AlenSony/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AlenSony/LeetCode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/AlenSony/LeetCode/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AlenSony/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -145,6 +147,7 @@ This is for storing my leetcode submissions
 | [0242-valid-anagram](https://github.com/AlenSony/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AlenSony/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [2008-maximum-earnings-from-taxi](https://github.com/AlenSony/LeetCode/tree/main/2008-maximum-earnings-from-taxi/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AlenSony/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -168,6 +171,7 @@ This is for storing my leetcode submissions
 | [0055-jump-game](https://github.com/AlenSony/LeetCode/tree/main/0055-jump-game/) | Medium |
 | [2029-stone-game-ix](https://github.com/AlenSony/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AlenSony/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AlenSony/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
